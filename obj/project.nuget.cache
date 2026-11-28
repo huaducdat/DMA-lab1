@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "9ro10aIp8+w=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\diepy\\OneDrive\\Desktop\\DMA\\StudentApi\\StudentApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\diepy\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\diepy\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\diepy\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\diepy\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.15\\system.diagnostics.diagnosticsource.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
